@@ -1,0 +1,16 @@
+{
+  "name": "QRGen Pro",
+  "short_name": "QRGen Pro",
+  "description": "Premium QR Code Generator with advanced styling",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f0f4f8",
+  "theme_color": "#6366f1",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3238/3238148.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
