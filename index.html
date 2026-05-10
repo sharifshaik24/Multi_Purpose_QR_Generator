@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en" data-theme="light">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,10 +10,13 @@
     <link rel="manifest" href="manifest.json">
     <meta name="theme-color" content="#6366f1">
     <!-- Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
+
 <body>
     <!-- Background Animated Blobs -->
     <div class="bg-blobs">
@@ -31,7 +35,7 @@
                 <i class="fa-solid fa-qrcode"></i>
                 <span>QRGen Pro</span>
             </div>
-            
+
             <div class="nav-section">
                 <h3>QR Types</h3>
                 <ul id="type-selector">
@@ -79,24 +83,29 @@
                         <div class="form-group">
                             <label>Pattern Style</label>
                             <div class="grid-select" id="dots-type">
-                                <div class="select-item active" data-val="square"><i class="fa-solid fa-square"></i> Square</div>
+                                <div class="select-item active" data-val="square"><i class="fa-solid fa-square"></i>
+                                    Square</div>
                                 <div class="select-item" data-val="dots"><i class="fa-solid fa-braille"></i> Dots</div>
-                                <div class="select-item" data-val="rounded"><i class="fa-solid fa-circle"></i> Rounded</div>
+                                <div class="select-item" data-val="rounded"><i class="fa-solid fa-circle"></i> Rounded
+                                </div>
                                 <div class="select-item" data-val="classy"><i class="fa-solid fa-gem"></i> Classy</div>
                             </div>
                         </div>
                         <div class="form-group">
                             <label>Corner Square Style</label>
                             <div class="grid-select" id="corners-square-type">
-                                <div class="select-item active" data-val="square"><i class="fa-regular fa-square"></i> Square</div>
+                                <div class="select-item active" data-val="square"><i class="fa-regular fa-square"></i>
+                                    Square</div>
                                 <div class="select-item" data-val="dot"><i class="fa-regular fa-circle"></i> Dot</div>
-                                <div class="select-item" data-val="extra-rounded"><i class="fa-solid fa-circle-notch"></i> Rounded</div>
+                                <div class="select-item" data-val="extra-rounded"><i
+                                        class="fa-solid fa-circle-notch"></i> Rounded</div>
                             </div>
                         </div>
                         <div class="form-group">
                             <label>Corner Dot Style</label>
                             <div class="grid-select" id="corners-dot-type">
-                                <div class="select-item active" data-val="square"><i class="fa-solid fa-square-full"></i> Square</div>
+                                <div class="select-item active" data-val="square"><i
+                                        class="fa-solid fa-square-full"></i> Square</div>
                                 <div class="select-item" data-val="dot"><i class="fa-solid fa-circle"></i> Dot</div>
                             </div>
                         </div>
@@ -153,7 +162,8 @@
                                 <span>Drag & Drop or Click to Upload</span>
                                 <input type="file" id="logo-input" accept="image/*">
                             </div>
-                            <button class="btn btn-secondary mt-2 w-100" id="remove-logo" style="display:none;">Remove Logo</button>
+                            <button class="btn btn-secondary mt-2 w-100" id="remove-logo" style="display:none;">Remove
+                                Logo</button>
                         </div>
                         <div class="form-group">
                             <label>Background behind Logo</label>
@@ -185,7 +195,7 @@
                     </div>
                 </section>
             </div>
-            
+
             <!-- History Section (Hidden by default) -->
             <div id="history-panel" class="card history-section" style="display:none;">
                 <div class="history-header">
@@ -209,10 +219,11 @@
                         <div class="spinner"></div>
                     </div>
                 </div>
-                
+
                 <div class="preview-actions">
                     <button class="btn btn-outline" id="copy-btn"><i class="fa-regular fa-copy"></i> Copy</button>
-                    <button class="btn btn-outline" id="share-btn"><i class="fa-solid fa-share-nodes"></i> Share</button>
+                    <button class="btn btn-outline" id="share-btn"><i class="fa-solid fa-share-nodes"></i>
+                        Share</button>
                     <button class="btn btn-outline" id="star-btn"><i class="fa-regular fa-star"></i> Save</button>
                 </div>
 
@@ -229,7 +240,15 @@
         </aside>
     </div>
 
+    <!-- Professional Footer -->
+    <footer class="app-footer">
+        <div class="footer-content">
+            <p>&copy; 2026 Developed by <span class="developer-highlight">Shaik Mohammed Sharif</span></p>
+        </div>
+    </footer>
+
     <!-- Script Entry -->
     <script type="module" src="/src/main.js"></script>
 </body>
+
 </html>
